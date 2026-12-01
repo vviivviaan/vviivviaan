@@ -55,8 +55,7 @@ Tenho interesse em **IA aplicada**, **automação de processos** e **desenvolvim
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=vviivviaan&show_icons=true&hide_border=true&locale=pt-br" alt="Estatísticas">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vviivviaan&layout=compact&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
+  <img src="https://streak-stats.demolab.com/?user=vviivviaan&locale=pt_BR&hide_border=true" alt="Sequência de contribuições">
 </p>
 
 ---
